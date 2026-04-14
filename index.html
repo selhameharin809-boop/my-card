@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIE STORE | Suggestion Engine</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">MOVIE<span>STORE</span></div>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search movies, genres, actors...">
+                <i class="search-icon">🔍</i>
+            </div>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Movies</a>
+                <a href="#">TV Shows</a>
+            </div>
+        </nav>
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="trending-badge">#1 Trending</span>
+                <h2>THE BATMAN</h2>
+                <div class="hero-meta">
+                    <span>2022</span>
+                    <span>PG-13</span>
+                    <span>2h 56m</span>
+                    <span class="rating">★ 7.8</span>
+                </div>
+                <p>When a sadistic serial killer begins murdering key political figures in Gotham, Batman is forced to investigate the city's hidden corruption and question his family's involvement.</p>
+                <div class="hero-btns">
+                    <button class="btn active" id="hero-trailer-btn">Watch Trailer</button>
+                    <button class="btn">Add to List</button>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <header>
+            <div class="subtitle">Personalized Suggestions</div>
+            <h1>MOVIE STORE</h1>
+            <p style="color: #888; margin-top: 10px;">The best platform to find your next favorite watch.</p>
+        </header>
+
+        <section class="filters-section">
+            <div class="filter-group">
+                <div class="filter-label">Mood</div>
+                <div class="filter-buttons" id="mood-filters">
+                    <button class="btn active" data-filter-type="mood" data-value="all">All Moods</button>
+                    <button class="btn" data-filter-type="mood" data-value="Exciting">Exciting</button>
+                    <button class="btn" data-filter-type="mood" data-value="Tense">Tense</button>
+                    <button class="btn" data-filter-type="mood" data-value="Happy">Happy</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <div class="filter-label">Language</div>
+                <div class="filter-buttons" id="lang-filters">
+                    <button class="btn active" data-filter-type="language" data-value="all">All Languages</button>
+                    <button class="btn" data-filter-type="language" data-value="English">English</button>
+                    <button class="btn" data-filter-type="language" data-value="Malayalam">Malayalam</button>
+                    <button class="btn" data-filter-type="language" data-value="Hindi">Hindi</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <div class="filter-label">Genre</div>
+                <div class="filter-buttons" id="genre-filters">
+                    <button class="btn active" data-filter-type="genre" data-value="all">All Genres</button>
+                    <button class="btn" data-filter-type="genre" data-value="Action">Action</button>
+                    <button class="btn" data-filter-type="genre" data-value="Thriller">Thriller</button>
+                    <button class="btn" data-filter-type="genre" data-value="Comedy">Comedy</button>
+                </div>
+            </div>
+        </section>
+
+        <main class="movie-grid" id="movie-grid">
+            <!-- Movie cards will be injected here by JS -->
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-logo">MOVIE<span>STORE</span></div>
+                <p>Your ultimate destination for cinematic experiences. curated with passion.</p>
+                <div class="social-links">
+                    <span>Follow us:</span>
+                    <a href="#">FB</a>
+                    <a href="#">TW</a>
+                    <a href="#">IG</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 MOVIE STORE. All rights reserved.
+            </div>
+        </footer>
+    </div>
+
+    <!-- Movie Details Modal -->
+    <div id="movie-modal" class="modal-overlay">
+        <div class="modal-content" id="modal-content">
+            <!-- Modal content injected by JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
